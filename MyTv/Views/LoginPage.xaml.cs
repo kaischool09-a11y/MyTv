@@ -6,7 +6,7 @@ namespace MyTv.Views;
 public partial class LoginPage : ContentPage
 {
     public LoginPage() : this(CreateViewModel())
-    {
+    { 
     }
       
     private static LoginViewModel CreateViewModel()
