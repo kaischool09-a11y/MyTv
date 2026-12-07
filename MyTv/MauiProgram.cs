@@ -1,18 +1,17 @@
 ﻿using Microsoft.Extensions.Logging;
 using MyTv.Data;
-using MyTv.Services;
 using MyTv.ViewModels;
 using MyTv.Views;
 
 namespace MyTv
-{
+{ 
     public static class MauiProgram
     {
         public static MauiApp CreateMauiApp()
         {
             var builder = MauiApp.CreateBuilder();
             builder.Services.AddSingleton<DatabaseService>();
-            builder.Services.AddSingleton<CurrentUserService>();
+            
             builder.Services.AddTransient<LoginViewModel>();
             builder.Services.AddTransient<RegisterViewModel>();
             builder.Services.AddTransient<HomeViewModel>();

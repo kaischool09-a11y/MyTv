@@ -1,22 +1,29 @@
 ﻿
+using SQLite;
+
 namespace MyTv.Models
 {
+    [Table("MediaItems")]
     public class MediaItem
     {
+        [PrimaryKey, AutoIncrement]
         public int MediaItemId { get; set; }
 
+        [Indexed]
         public int TmdbId { get; set; }
 
-        public string Title { get; set; }
+        [NotNull]
+        public string Title { get; set; } = string.Empty;
 
-        public string Overview { get; set; }
+        public string Overview { get; set; } = string.Empty;
 
-        public string PosterPath { get; set; }
+        public string PosterPath { get; set; } = string.Empty;
 
-        public string MediaType { get; set; }
+        [NotNull]
+        public string MediaType { get; set; } = string.Empty;
 
-        public string ReleaseDate { get; set; }
+        public string ReleaseDate { get; set; } = string.Empty;
 
-        public string Genre { get; set; }
+        public string Genre { get; set; } = string.Empty;
     }
 }

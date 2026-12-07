@@ -1,26 +1,23 @@
-﻿using System.Windows.Input;
-using MyTv.Services;
+﻿
+using System.Windows.Input;
+using MyTv.Models;
 
 namespace MyTv.ViewModels
 {
     public class HomeViewModel
     {
-        private CurrentUserService currentUserService;
-
         public string WelcomeMessage { get; set; }
 
         public ICommand LogoutCommand { get; set; }
 
-        public HomeViewModel(CurrentUserService currentUserService)
+        public HomeViewModel()
         {
-            this.currentUserService = currentUserService;
-
             WelcomeMessage = "Welcome, " +
-                currentUserService.CurrentUser.Username + "!!";
+                AppSession.CurrentUser.Username + "!!";
 
             LogoutCommand = new Command(async () =>
             {
-                currentUserService.Logout();
+                AppSession.CurrentUser = null;
 
                 await Shell.Current.GoToAsync("//WelcomePage");
             });

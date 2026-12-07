@@ -1,15 +1,26 @@
 ﻿
+using SQLite;
+
 namespace MyTv.Models
 {
+    [Table("Users")]
     public class User
     {
+        [PrimaryKey, AutoIncrement]
         public int UserId { get; set; }
 
-        public string Username { get; set; }
+        [Unique, NotNull]
+        public string Username { get; set; } = string.Empty;
 
-        public string Password { get; set; }
+        [NotNull]
+        public string Password { get; set; } = string.Empty;
 
-        public string Role { get; set; }
+        [NotNull]
+        public string Role { get; set; } = "Registered";
+
+        public string FirstName { get; set; } = string.Empty;
+
+        public string LastName { get; set; } = string.Empty;
 
         public bool IsBlocked { get; set; }
     }
