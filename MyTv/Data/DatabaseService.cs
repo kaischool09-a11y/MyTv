@@ -23,6 +23,7 @@ namespace MyTv.Data
             await database.CreateTableAsync<MediaItem>();
             await database.CreateTableAsync<WatchlistItem>();
             await database.CreateTableAsync<Rating>();
+            await database.CreateTableAsync<ViewingHistoryItem>();
         }
         public async Task<int> AddUser(User user)
         {
