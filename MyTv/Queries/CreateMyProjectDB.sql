@@ -19,7 +19,7 @@ CREATE TABLE MediaItems (
     PosterPath TEXT,
     MediaType TEXT NOT NULL,
     ReleaseDate TEXT,
-    Genre TEXT 
+    Genre TEXT  
 );
 
 CREATE TABLE Ratings (
