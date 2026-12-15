@@ -1,5 +1,5 @@
 ﻿
-PRAGMA foreign_keys = ON;
+/* PRAGMA foreign_keys = ON;
 
 CREATE TABLE Users (
     UserId INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -50,3 +50,4 @@ CREATE TABLE ViewingHistory (
     FOREIGN KEY (UserId) REFERENCES Users(UserId),
     FOREIGN KEY (MediaItemId) REFERENCES MediaItems(MediaItemId)
 );
+*/
